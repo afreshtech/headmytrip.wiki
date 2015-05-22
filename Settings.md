@@ -8,3 +8,26 @@
 | Authentication: | [Required](https://github.com/Kloudnation/ft-api/wiki/Authentication) |
 
 ###Request Data
+
+| Parameter | Type| Required|
+|:---|:---|:---|
+| cityid | integer| YES|
+| fullname | string| YES|
+| phone| integer| YES|
+| email| string/integer| YES|
+| makeid| integer| YES|
+| modelid| integer| YES|
+| carnumber| string/integer| YES|
+
+Request Examples
+```
+{
+   "cityid":"1",
+   "fullname":"satheesh as",
+   "phone":"9629059297",
+   "email":"satheesh@afreshtech.com",
+   "makeid":"6",
+   "modelid":"2",
+   "carnumber":"TN23555"
+}
+```
