@@ -14,4 +14,4 @@ All requests in this API require authentication.
  
 
 ## Resources
-* settings
+* [Settings](https://github.com/afreshtech/headmytrip/wiki/Settings)
