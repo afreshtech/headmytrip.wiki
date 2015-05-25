@@ -33,8 +33,19 @@ Request Examples
 ```
 Response Example
 ```
-{
-   "savesettings":"success",
-   "mobileverificationcode":"sent"
-}
+[
+  {
+    "userid": "7",
+    "cityid": "1",
+    "fullname": "satheesh as",
+    "phone": "9629059297",
+    "isphoneverified": "0",
+    "phoneverificationcode": "23618",
+    "email": "satheesh@afreshtech.com",
+    "makeid": "6",
+    "modelid": "2",
+    "carnumber": "TN23555",
+    "createddate": "2015-05-25 03:26:07"
+  }
+]
 ```
