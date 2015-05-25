@@ -5,7 +5,7 @@
 | URI: | http://api.headmytrip.com/settings/savesettings.json|
 |:---|:---|
 | Method: | POST|
-| Authentication: | [Required](https://github.com/Kloudnation/ft-api/wiki/Authentication) |
+| Authentication: | [Required](https://github.com/afreshtech/headmytrip/wiki/Authentication) |
 
 ###Request Data
 
