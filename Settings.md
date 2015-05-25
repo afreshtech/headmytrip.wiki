@@ -2,7 +2,7 @@
 
 ## Save settings
 
-| URI: | https://api.headmytrip.com/settings/savesettings.json|
+| URI: | http://api.headmytrip.com/settings/savesettings.json|
 |:---|:---|
 | Method: | POST|
 | Authentication: | [Required](https://github.com/Kloudnation/ft-api/wiki/Authentication) |
@@ -13,7 +13,7 @@
 |:---|:---|:---|
 | cityid | integer| YES|
 | fullname | string| YES|
-| phone| integer| YES|
+| phone| string| YES|
 | email| string/integer| YES|
 | makeid| integer| YES|
 | modelid| integer| YES|
