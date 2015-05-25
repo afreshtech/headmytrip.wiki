@@ -1,7 +1,7 @@
 ## Authentication
 
-# Request Header
-Content-Type:application/json
-Set username password with header 
-username:admin
-password:1234
+# Request Header with username password
+Content-Type:application/json<br>
+Set username password with header <br>
+username:admin<br>
+password:1234<br>
