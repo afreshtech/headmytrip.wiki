@@ -1,7 +1,7 @@
 # Welcome to the headmytrip Rest API wiki!
 
 
-## # Base URL
+##  Base URL
 
 `http://api.headmytrip.com/`
 
