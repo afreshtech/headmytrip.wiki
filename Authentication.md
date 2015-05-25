@@ -1,6 +1,6 @@
 ## Authentication
 
-# Request Header with username password
+Request Header with username and password<br>
 Content-Type:application/json<br>
 Set username password with header <br>
 username:admin<br>
