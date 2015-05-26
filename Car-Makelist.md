@@ -6,3 +6,13 @@
 |:---|:---|
 | Method: | GET|
 | Authentication: | [Required](https://github.com/afreshtech/headmytrip/wiki/Authentication) |
+
+###Request Data
+
+| Parameter | Type| Required|
+|:---|:---|:---|
+| makeid | integer| YES|
+| makename | string| YES|
+
+
+
