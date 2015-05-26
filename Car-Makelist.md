@@ -7,19 +7,18 @@
 | Method: | GET|
 | Authentication: | [Required](https://github.com/afreshtech/headmytrip/wiki/Authentication) |
 
-###Response Data
-
-| Parameter | Type| Required|
-|:---|:---|:---|
-| makeid | integer| YES|
-| makename | string| YES|
-
 Response Example
 ```
-{
-    "makeid":"1",
-    "makename":"Suzuki"
-}
+[
+    {
+        "makeid":"1",
+        "makename":"Suzuki"
+    }
+    {
+        "makeid":"2",
+        "makename":"Hyundai"
+    }
+]
 ```
 
 
