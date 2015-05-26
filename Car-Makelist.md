@@ -14,5 +14,12 @@
 | makeid | integer| YES|
 | makename | string| YES|
 
+Request Examples
+```
+{
+    "makeid":"1",
+    "makename":"Suzuki"
+}
+```
 
 
