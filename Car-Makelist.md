@@ -7,7 +7,7 @@
 | Method: | GET|
 | Authentication: | [Required](https://github.com/afreshtech/headmytrip/wiki/Authentication) |
 
-###Request Data
+###Response Data
 
 | Parameter | Type| Required|
 |:---|:---|:---|
