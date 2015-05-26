@@ -24,7 +24,7 @@ Request Examples
 Response Example
 ```
 [
-{
+  {
     "modelid": "71",
     "modelname": "Belta",
     "makeid": "6"
