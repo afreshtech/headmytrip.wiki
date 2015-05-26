@@ -14,7 +14,7 @@
 | makeid | integer| YES|
 | makename | string| YES|
 
-Request Examples
+Response Examples
 ```
 {
     "makeid":"1",
