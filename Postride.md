@@ -18,7 +18,7 @@
 | amount| integer/float| YES|
 | traveldate| date| YES|
 | traveltime| time| YES|
-| termsconditions| integer (0 or 1)| YES|
+| termsconditions| integer| YES|
 
 
 Request Examples
