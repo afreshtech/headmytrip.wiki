@@ -20,3 +20,4 @@ All requests in this API require authentication.
 * [Car Modellist](https://github.com/afreshtech/headmytrip/wiki/Car-Modellist)
 * [Booking](https://github.com/afreshtech/headmytrip/wiki/Booking)
 * [City List](https://github.com/afreshtech/headmytrip/wiki/City-List)
+* [Local List](https://github.com/afreshtech/headmytrip/wiki/Local-List)
