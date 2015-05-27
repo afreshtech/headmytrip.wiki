@@ -1,8 +1,8 @@
-## Local List
+## Area List
 
-## Local List Resources
+## Area List Resources
 
-| URI: | http://api.headmytrip.com/local/locallist.json |
+| URI: | http://api.headmytrip.com/area/arealist.json |
 |:---|:---|
 | Method: | Post |
 | Authentication: | [Required](https://github.com/afreshtech/headmytrip/wiki/Authentication) |
@@ -25,8 +25,8 @@ Response Example
 ```
 [
   {
-      "localid": "1",
-      "localname": "Puzhuthivakam",
+      "areaid": "1",
+      "areaname": "Puzhuthivakam",
       "cityid": "1"
   }
 ]
