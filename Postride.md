@@ -14,11 +14,11 @@
 | userid| integer| YES|
 | fromlocalid| integer| YES|
 | tolocalid| integer| YES|
-| additionalarea| string/integer| YES|
+| additionalarea| string/integer| NO (Note:if user not enter additionalarea Set "additionalarea":"0") |
 | amount| integer/float| YES|
 | traveldate| date| YES|
 | traveltime| time| YES|
-| termsconditions| integer| YES|
+| termsconditions| integer| YES (Note: it should be always like ("termsconditions":"1")  1 represent as Agree )|
 
 
 Request Examples
