@@ -18,7 +18,7 @@
 | amount| integer/float| YES|
 | traveldate| date| YES|
 | traveltime| time| YES|
-| termsconditions| integer| YES (Note: it should be always like ("termsconditions":"1")  1 represent as Agree )|
+| termsconditions| integer| YES (Note: it should be always like ("termsconditions":"1"),  1 represent as Agree )|
 
 
 Request Examples
