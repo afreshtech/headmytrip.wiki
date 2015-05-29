@@ -22,3 +22,4 @@ All requests in this API require authentication.
 * [City List](https://github.com/afreshtech/headmytrip/wiki/City-List)
 * [Area List](https://github.com/afreshtech/headmytrip/wiki/Area-List)
 * [Find Ride](https://github.com/afreshtech/headmytrip/wiki/Find-Ride)
+* [Mobile Verification](https://github.com/afreshtech/headmytrip/wiki/Mobile-Verification)
