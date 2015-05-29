@@ -72,8 +72,6 @@ Response Example
 ```
 Zero search result response example 
 ```
-{
-  "result": "0"
-}
+[]
 
 ```
