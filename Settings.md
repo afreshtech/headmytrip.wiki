@@ -22,6 +22,7 @@
 Request Examples
 ```
 {
+   "userid":"0",
    "cityid":"1",
    "fullname":"satheesh as",
    "phone":"9629059297",
