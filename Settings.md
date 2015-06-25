@@ -14,6 +14,7 @@
 | cityid | integer| YES|
 | fullname | string| YES|
 | phone| string| YES|
+| gender| string| YES|
 | email| string/integer| YES|
 | makeid| integer| YES|
 | modelid| integer| YES|
