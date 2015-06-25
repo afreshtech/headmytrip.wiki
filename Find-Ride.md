@@ -30,7 +30,7 @@ Request Examples with gender
     "fromareaid":"4",
     "toareaid":"3",
     "date":"2015-05-26",
-     "gender":"F"
+    "gender":"F"
 }
 ```
 
