@@ -14,8 +14,9 @@
 | fromareaid | integer | YES |
 | toareaid | integer | YES |
 | date | date | YES |
+| gender| string| NO|
 
-Request Examples
+Request Examples with out gender
 ```
 {
     "fromareaid":"4",
@@ -23,6 +24,20 @@ Request Examples
     "date":"2015-05-26"
 }
 ```
+Request Examples with gender
+```
+{
+    "fromareaid":"4",
+    "toareaid":"3",
+    "date":"2015-05-26",
+     "gender":"F"
+}
+```
+
+
+
+
+
 Response Example
 ```
 [
